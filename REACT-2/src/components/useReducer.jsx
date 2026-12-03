@@ -18,7 +18,7 @@ export default function Red(){
         <>
             <div>
                 <h1>Count:{count}</h1>
-                <button onClick={()=>dispatch({ type:"increment"})}>INCREMENT</button>
+                <button onClick={()=>dispatch({type:"increment"})}>INCREMENT</button>
                 <button onClick={()=>dispatch({type:"decrement"})}>DECREMENT</button>
                 <button onClick={()=>dispatch({type:"reset"})}>RESET</button>
             </div>

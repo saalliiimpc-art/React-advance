@@ -4,6 +4,41 @@
       "name": "SALIM",
       "age": "20",
       "id": "oNEJX1WyhT4"
+    },
+    {
+      "name": "ABI ",
+      "age": "45",
+      "id": "f7wY5YmBGjU"
+    },
+    {
+      "name": "SABITH",
+      "age": "56",
+      "id": "hBPTwRj77yI"
+    },
+    {
+      "name": "BASITH",
+      "age": "12",
+      "id": "i21YFFJIk4w"
+    },
+    {
+      "name": "ANMIR",
+      "age": "-1",
+      "id": "IvI4oCs2kvM"
+    },
+    {
+      "name": "DOMANIC",
+      "age": "32",
+      "id": "jWps39w2f04"
+    },
+    {
+      "name": "XSX",
+      "age": "3",
+      "id": "LT0rw67t3wY"
+    },
+    {
+      "name": "SXXSXDXD",
+      "age": "3",
+      "id": "1wQp9V6tsuY"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

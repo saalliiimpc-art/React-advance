@@ -9,19 +9,19 @@ export default function Dashboard(){
         <BrowserRouter>
 
             <Link to="/">Home</Link>
-            <Link to="/about">About</Link>
-            <Link to="/contact">Contact</Link>
+            <Link to="/About">About</Link>
+            <Link to="/Contact">Contact</Link>
+        
 
             <Routes>
+           
 
-                <Route path="/" element={<Home />} />
-
-                <Route path="/about" element={<About />} />
-
-                <Route path="/contact" element={<Contact />} />
-
+                <Route path="/" element={<Home />}/>
+                <Route path="/About" element={<About />}/>
+                <Route path="/Contact" element={<Contact />}/>
+               
             </Routes>
-
+        
         </BrowserRouter>
     )
 }

@@ -1,15 +1,20 @@
 import { createContext } from "react";
-import Home from "./user2";
 
 
-export const Variablee=createContext();
+import Home from "./usecontextchild";
 
+ export const vari=createContext()
 
-export default function Context(){
+export  default function Parent(){
+    let username="salim"
+
     return(
-        <Variablee.Provider value="salim">
-            <Home />
-            
-        </Variablee.Provider>
+        <div>
+            <vari.Provider value={username}>
+                <Home />
+            </vari.Provider>
+
+        </div>
     )
+
 }

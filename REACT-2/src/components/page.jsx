@@ -5,7 +5,7 @@ export default function Students(){
     const [page, setPage] = useState(1);
 
 
-    const perPage=2;
+    const perPage=3;
   
     
 

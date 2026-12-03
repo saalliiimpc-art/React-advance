@@ -1,14 +1,14 @@
+import Parent from "./components/usecontext"
 
-import Dashboard from "./Dashbord"
 function App() {
 
 
   return (
     <>
 
+     <Parent />    
     
-    <Dashboard />
-      
+
     </>
   )
 }
